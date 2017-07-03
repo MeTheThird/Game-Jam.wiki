@@ -47,7 +47,10 @@ hold down the right side of the screen to move the hero right, left to move left
 
 #### Week 1
 * Set up scene (1 day)
-* Code the game scene (2 days)
-* Get art (1 day)
+* Code the Hero class (2 hours)
+* Code the Enemy class (2 hours)
+* Set up physics (4 hours)
+* Code the touch inputs (4 hours)
+* Create more levels (1 day)
 
 [Back to top ^](#)
