@@ -32,11 +32,11 @@ Platforms with enemies - platformer gunner
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Gameplay
+* Maybe main menu later?
 
 #### Controls/Input
-[describe the control scheme used in the game]
-
+hold down the right side of the screen to move the hero right, left to move left, swipe up to jump, double tap anywhere to fire a bullet.
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
@@ -51,25 +51,8 @@ Platforms with enemies - platformer gunner
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your game_
-* [goals for the week]
-
-#### Week 2
-_finishing a playable build_
-* [goals for the week, should be finishing a playable game]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core gameplay]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Set up scene (1 day)
+* Code the game scene (2 days)
+* Get art (1 day)
 
 [Back to top ^](#)
