@@ -20,14 +20,11 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
-
+Topple the evil hamster regime.
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
-
+Move right, left, jump, and shoot.
 #### Level Design
-[describe what a typical level or puzzle would look like]
-
+Platforms with enemies - platformer gunner
 [Back to top ^](#)
 
 ---
